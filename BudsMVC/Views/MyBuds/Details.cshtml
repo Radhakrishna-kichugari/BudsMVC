@@ -1,0 +1,42 @@
+﻿@model BudsMVC.Models.MyBud
+
+@{
+    ViewBag.Title = "Details";
+}
+
+<h2>Details</h2>
+
+<div>
+    <h4>MyBud</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.BCompany)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.BCompany)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.BType)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.BType)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.BChargerT)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.BChargerT)
+        </dd>
+
+    </dl>
+</div>
+<p>
+    @Html.ActionLink("Edit", "Edit", new { id = Model.BId }) |
+    @Html.ActionLink("Back to List", "Index")
+</p>
